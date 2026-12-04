@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Product Manager</title>
+    <style>
+        label, input{
+            display: block;
+            margin-bottom: 5px;
+        }
+        button{
+            margin-bottom: 10px;
+        }
+    </style>
+
+</head>
+<body>
+    <h1>Products</h1>
+
+    <form id="productForm">
+        <label for="name">Name:</label>
+        <input id="name" maxlength="100" required>
+        <br>
+        <label for="price">Price:</label>
+        <input id="price" type="number" required>
+        <br>
+        <label for="stock">Stock:</label>
+        <input id="stock" type="number" required>
+        <br>
+        <button type="submit">Save</button>
+    </form>
+
+    <div id="message"></div>
+    <table border="1">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Price</th>
+                <th>Stock</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody id="products"></tbody>
+    </table>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
